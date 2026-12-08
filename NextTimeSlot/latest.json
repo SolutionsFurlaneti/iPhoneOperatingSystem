@@ -1,9 +1,9 @@
 {
   "platform": "ios",
-  "versionCode": 117,
-  "versionName": "1.0.117",
-  "commit": "6328155de46cf5b3daef9c09e95b4394e3f8958f",
-  "sha256": "1e924514d9c63ff8245378e551f5b876c38750f4ad05095556ce599bdfde6975",
+  "versionCode": 118,
+  "versionName": "1.0.118",
+  "commit": "a671df88d12af8833c6a14baae090677f677e797",
+  "sha256": "5942ee27836519758409fdc0f88331d871b2425eee537cc55527ffb4b6feda36",
   "file": "NextTimeSlot-iOS.zip",
   "downloadUrl": "https://raw.githubusercontent.com/SolutionsFurlaneti/iPhoneOperatingSystem/main/NextTimeSlot/NextTimeSlot-iOS.zip",
   "installUrl": "https://nexttimeslot.online"
